@@ -1,0 +1,159 @@
+/* @media (prefers-color-scheme: dark) {
+    .dark\:bg-gray-900 {
+        --tw-bg-opacity: 1;
+        background-color: transparent;
+    }
+}
+
+@media (min-width: 768px) {
+    @media (prefers-color-scheme: dark) {
+        .md\:dark\:bg-gray-900 {
+            --tw-bg-opacity: 1;
+            background-color: transparent;
+        }
+    }
+} */
+
+      /* // width: {
+      //   DEFAULT: '100%',  // أقل من sm: يأخذ العرض كاملًا
+      //   sm: '50%',        // من sm فما فوق: 80%
+      //   md: '50%',        // يمكنك تكرارها لتثبيتها في باقي البريكبوينتس
+      //   lg: '60%',
+      //   xl: '60%',
+      //   '2xl': '60%',
+      // }} , */
+      
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+    font-family: "main-font";
+    src: url(../fonts/Tajawal-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "segoui";
+    src: url(../fonts/segoeuithis.ttf);
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* navbar */
+
+nav{
+    background-color: transparent !important;
+
+   
+}
+
+nav ul{
+    background-color: transparent !important;
+    
+}
+
+/* main section */
+
+.main-section{
+    background-color:#205359 ;
+    
+}
+
+
+
+.hover\:bg-\[\#E99644\]:hover {
+    --tw-bg-opacity: 1;
+    background-color: #E99644 !important; 
+}
+
+/* width="474" height="1080" */
+
+
+.cards p{
+    color:#53636C;
+}
+
+.cards  .icon{
+    color: #283C47;
+}
+
+.card{
+    cursor: pointer;
+}
+
+
+.cards .card:hover{
+    background-color: #47AAA2;
+    color:white ;
+    transition: all 0.3s;
+}
+
+.cards .card:hover .icon{
+    color:white ;
+    transition: all 0.3s;
+}
+
+.cards .card:hover p{
+    color:white ;
+    transition: all 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #3b82f6;        /* نفس لون Tailwind blue-500 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3); /* تأثير ring */
+  outline: none;                /* إزالة الخط الأزرق الافتراضي */
+  transition: 0.2s ease;
+}
+
+.partenters{
+    font-weight: 600;
+}
+
+.sales-section h3{
+    font-size: 1.75rem;
+}
+
+
+/* contact form*/
+
+form input:focus, form textarea:focus {
+    border-color: #2a9d94;
+    box-shadow: 0 0 0 3px rgba(42, 157, 148, 0.3);
+    outline: none;
+    transition: 0.2s ease;
+}
+
+@keyframes drawLine {
+  from {
+    stroke-dasharray: 300;
+    stroke-dashoffset: 300;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw path {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: drawLine 1s ease forwards;
+}
+
+
+/* a {
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0% 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 2px;
+  transition: background-size .3s;
+}
+
+a:hover, a:focus {
+  background-size: 100% 2px;
+} */
